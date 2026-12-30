@@ -1,19 +1,19 @@
 <h1 align="center">Hi 👋, I'm Sajarin M</h1>
 <h3 align="center">
-  Software Engineer at NodeShift
+  Full Stack Developer
 </h3>
 <br />
 
-- 🔭 I’m currently working at <a href="https://nodeshift.com/"><b>NodeShift</b></a> - 📫 How to reach me
+- 🔭 Full stack developer working with React, Next.js, TypeScript and Node.js. Previously at NodeShift. - 📫 How to reach me
   **sajarinm@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://linkedin.com/in/sajarin-m-3649b31a9" target="blank"
+  <a href="https://www.linkedin.com/in/sajarinm/" target="blank"
     ><img
       align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="sajarin-m-3649b31a9"
+      alt="sajarinm"
       height="30"
       width="40"
   /></a>
