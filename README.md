@@ -4,8 +4,8 @@
 </h3>
 <br />
 
-- 🔭 Full stack developer working with React, Next.js, TypeScript and Node.js. Previously at NodeShift. - 📫 How to reach me
-  **sajarinm@gmail.com**
+- 🔭 Full stack developer working with React, Next.js, TypeScript and Node.js. Previously at NodeShift.
+- 📫 How to reach me: **sajarinm@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -115,22 +115,6 @@
       alt="sajarinm"
     />
   </a>
-</p>
-
-<p>
-  <img
-    align="left"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=sajarin-m&show_icons=true&locale=en&layout=compact"
-    alt="sajarin-m"
-  />
-</p>
-
-<p>
-  &nbsp;<img
-    align="left"
-    src="https://github-readme-stats.vercel.app/api?username=sajarin-m&show_icons=true&locale=en"
-    alt="sajarin-m"
-  />
 </p>
 
 <p>
